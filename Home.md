@@ -1,3 +1,5 @@
+Work in progress
+
 Welcome to the heartbeatjs wiki!
 
 # Examples
